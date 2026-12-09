@@ -2,6 +2,9 @@
 
 **WinFlux**, Windows 10 ve Windows 11 için **WindowTop Pro** ve **DeskPins** özelliklerini tek bir ultra hafif, donanım hızlandırmalı ve açık kaynaklı araçta birleştiren gelişmiş pencere yöneticisidir.
 
+
+<img width="860" height="500" alt="winflux" src="https://github.com/user-attachments/assets/0076dcc3-ed4c-41d0-a2c2-8e8a859cd3be" />
+
 Doğrudan yerel Win32 API çağrıları (`user32.dll`, `dwmapi.dll`, `magnification.dll`, `kernel32.dll`) ve hafif `PySide6` arayüz katmanı ile çalışır.
 
 ---
